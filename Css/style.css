@@ -1,0 +1,102 @@
+:root {
+    --cor-principal:#47c6ec;
+    --cor-hover:#398fff;
+    --cor-texto:#05023a;
+    --cor-branca:#ffffff;
+    --cor-voltar:#ddeff5;
+    --bg-image: url(../imagens/nuvem.jpg);
+}
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+   background: var(--bg-image);
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+   background-color: var(--cor-principal);
+   scroll-behavior: smooth;
+}
+
+header{
+    background-color: var(--cor-principal);
+    color: var(--cor-branca);
+    text-align: center;
+    padding: 15px 30px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    color: var(--cor-branca);
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+body {
+    font-family: Rix Toy Story, Arial, Helvetica;
+    background-color: var(--cor-principal);
+    color: var(--cor-branca);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+nav a {
+    color: var(--cor-branca);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--cor-hover)!important;
+}
+
+.voltar {
+    text-decoration: none;
+    color: var(--cor-branca);
+    font-weight: bold;
+    transition: 0.3;
+}
+
+.voltar: hover {
+    color: var(--cor-voltar);
+}
+
+footer {
+    background-color: var(--cor-principal);
+    color: var(--cor-branca);
+    text-align: center;
+    padding: 20px;
+}
+
+.container-menu {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.5rem;
+}
+
+.card {
+   background-color: var(--cor-principal);
+   margin-bottom: 40px;
+   padding: 30px;
+   border-radius: 12px;
+   box-shadow: 0 0 10px var(--cor-texto);
+}
+
+.card h2 {
+    color: var(--cor-branca);
+    margin-bottom: 20px;
+}
